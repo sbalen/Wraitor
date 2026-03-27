@@ -52,7 +52,11 @@ The default model is `qwen2.5:1.5b`, which runs fast on M1 and later. It is smal
 To use a different model, change the `model` property in `LLMClient.swift`.
 
 ## Roadmap
-
+- More text editor features: such as bold and italic
 - Bundle llama.cpp + model inside the app (no Ollama dependency)
+- Spell checking
 - Ollama model picker in preferences
-- Word count / status bar
+
+
+
+
